@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sufyan Property Dealer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #111; color: white;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-warning sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">
+                <i class="bi bi-buildings-fill text-warning me-2"></i>Sufyan <span class="text-warning">Property</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#sale-slider">For Sale</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#rent-slider">For Rent</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-warning text-dark px-3 fw-bold ms-2 active" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container my-5">
+        <div class="row g-5 align-items-center">
+            
+            <div class="col-md-5">
+                <h1 class="fw-bold text-warning mb-3">Get in Touch</h1>
+                <p class="text-secondary mb-5">Click on any box below to connect with us instantly.</p>
+                
+                <div class="contact-box">
+                    <div class="icon-circle"><i class="bi bi-geo-alt-fill"></i></div>
+                    <div>
+                        <div class="contact-label">Office Location</div>
+                        <div class="contact-value">Shabazkhel, Mianwali</div>
+                    </div>
+                </div>
+
+                <a href="tel:03126766786" class="contact-box">
+                    <div class="icon-circle"><i class="bi bi-telephone-fill"></i></div>
+                    <div>
+                        <div class="contact-label">Call Now</div>
+                        <div class="contact-value">0312-6766786</div>
+                    </div>
+                </a>
+
+                <a href="https://wa.me/923126766786" target="_blank" class="contact-box">
+                    <div class="icon-circle"><i class="bi bi-whatsapp"></i></div>
+                    <div>
+                        <div class="contact-label">WhatsApp Chat</div>
+                        <div class="contact-value">0312-6766786</div>
+                    </div>
+                </a>
+
+                <div class="mt-4">
+                    <h5 class="fw-bold mb-3 text-white">Follow Us</h5>
+                    <a href="https://www.tiktok.com/@nadirsufyankhan" target="_blank" class="btn btn-dark border border-secondary me-2 social-btn"><i class="bi bi-tiktok text-warning fs-5"></i></a>
+                    <a href="https://www.instagram.com/nadir_._khan" target="_blank" class="btn btn-dark border border-secondary me-2 social-btn"><i class="bi bi-instagram text-warning fs-5"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" class="btn btn-dark border border-secondary social-btn"><i class="bi bi-facebook text-warning fs-5"></i></a>
+                </div>
+            </div>
+
+            <div class="col-md-7">
+                <div class="card bg-dark border border-secondary p-4 shadow-lg" style="border-radius: 20px;">
+                    <h3 class="fw-bold text-white mb-4">Send us a Message</h3>
+                    
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label class="text-warning">Full Name</label>
+                            <input type="text" id="nameInput" class="form-control bg-black text-white border-secondary mt-1 py-3" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="text-warning">Phone Number</label>
+                            <input type="tel" id="phoneInput" class="form-control bg-black text-white border-secondary mt-1 py-3" placeholder="03xx-xxxxxxx">
+                        </div>
+                        <div class="mb-3">
+                            <label class="text-warning">Message</label>
+                            <textarea id="msgInput" class="form-control bg-black text-white border-secondary mt-1" rows="4" placeholder="I am interested in..."></textarea>
+                        </div>
+                        <button type="button" onclick="sendMessage()" class="btn btn-warning w-100 fw-bold py-3 fs-5 rounded-pill shadow-lg">Submit Message</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer-section mt-auto">
+        <div class="container">
+            <div class="row g-4">
+                
+                <div class="col-md-4">
+                    <h3 class="footer-brand text-warning fw-bold mb-3">Sufyan Property Dealer</h3>
+                    <p class="text-secondary small">
+                        Your trusted partner in Mianwali real estate. We deal in sale, purchase, rent, and investment consultancy with 100% transparency.
+                    </p>
+                    <div class="mt-4">
+                        <h6 class="text-white fw-bold">Address:</h6>
+                        <p class="text-secondary"><i class="bi bi-geo-alt-fill text-warning me-2"></i> Shabazkhel, Mianwali</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <h4 class="text-white fw-bold mb-4">Quick Contact</h4>
+                    <ul class="list-unstyled footer-contact">
+                        <li class="mb-3">
+                            <a href="tel:03126766786" class="d-flex align-items-center text-decoration-none">
+                                <span class="icon-box"><i class="bi bi-telephone-fill"></i></span>
+                                <span class="ms-3 text-white">0312-6766786</span>
+                            </a>
+                        </li>
+                        
+                        <li class="mb-3">
+                            <a href="https://wa.me/923126766786" target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <span class="icon-box"><i class="bi bi-whatsapp"></i></span>
+                                <span class="ms-3 text-white">0312-6766786</span>
+                            </a>
+                        </li>
+
+                        <li class="mb-3">
+                            <a href="mailto:nadirsufyankhan.dev@gmail.com" class="d-flex align-items-center text-decoration-none">
+                                <span class="icon-box"><i class="bi bi-envelope-fill"></i></span>
+                                <span class="ms-3 text-white small">nadirsufyankhan.dev@gmail.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4 class="text-white fw-bold mb-4">Follow Us</h4>
+                    <div class="d-flex gap-3">
+                        <a href="https://www.tiktok.com/@nadirsufyankhan" target="_blank" class="social-btn"><i class="bi bi-tiktok"></i></a>
+                        <a href="https://www.instagram.com/nadir_._khan" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" class="social-btn"><i class="bi bi-facebook"></i></a>
+                    </div>
+                    <p class="text-secondary mt-3 small">
+                        Stay updated with our latest inventory on social media.
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary mt-5">
+            <div class="text-center pb-3">
+                <p class="text-secondary small mb-0">
+                    &copy; 2026 Sufyan Property Dealer. All Rights Reserved. <br>
+                    <span class="text-muted">Developed by <span class="text-warning">Nadir Sufyan Khan</span></span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

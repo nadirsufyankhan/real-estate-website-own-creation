@@ -1,0 +1,522 @@
+/* General Font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar Background - Premium Dark Color */
+.navbar {
+    background-color: #1a1a1a !important; /* Gehra Kala/Grey */
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* Brand Name Style */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Navbar Links Style */
+.nav-link {
+    color: #e0e0e0 !important; /* Halki Safedi */
+    margin-right: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease; /* Smooth effect k liye */
+}
+
+/* HOVER EFFECTS - Jab mouse upar aye */
+.nav-link:hover {
+    color: #ffc107 !important; /* Gold Color */
+    transform: translateY(-2px); /* Thora sa upar uthay ga */
+}
+
+/* Dropdown Menu Style */
+.dropdown-menu {
+    background-color: #2c2c2c;
+    border: none;
+    border-top: 3px solid #ffc107; /* Upar Gold line */
+}
+
+.dropdown-item {
+    color: white;
+    padding: 10px 20px;
+}
+
+.dropdown-item:hover {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Search Bar Styling */
+.form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid #444;
+    color: white;
+}
+
+.form-control/* General Font Settings */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar Background - Dark Theme */
+.navbar {
+    background-color: #1a1a1a !important; /* Premium Dark Grey */
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* Brand Name Styling */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Navbar Links Styling */
+.nav-link {
+    color: #e0e0e0 !important; /* Off-White Text */
+    margin-right: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease; /* Smooth Animation */
+}
+
+/* Link Hover Effect (Jab mouse upar aye) */
+.nav-link:hover {
+    color: #ffc107 !important; /* Gold Color */
+    transform: translateY(-2px); /* Slight lift up */
+}
+
+/* Dropdown Menu Styling */
+.dropdown-menu {
+    background-color: #2c2c2c;
+    border: none;
+    border-top: 3px solid #ffc107; /* Gold Top Border */
+}
+
+.dropdown-item {
+    color: white;
+    padding: 10px 20px;
+    border-bottom: 1px solid #444;
+}
+
+.dropdown-item:hover {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Search Bar Styling */
+.form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid #444;
+    color: white;
+}
+
+.form-control:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-color: #ffc107;
+    box-shadow: none;
+}
+
+/* Search Placeholder Color */
+.form-control::placeholder {
+    color: #bbb;
+}:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-color: #ffc107;
+    box-shadow: none;
+}
+
+/* Search Placeholder Color */
+.form-control::placeholder {
+    color: #bbb;
+}
+
+
+
+/* hero */
+/* --- CAROUSEL STYLING START --- */
+
+/* Banner Image Height Fix */
+.banner-img {
+    height: 85vh; /* Screen ka 85% hissa cover karega */
+    object-fit: cover; /* Photo stretch nahi hogi */
+}
+
+/* Dark Overlay (Taake text saaf parha jaye) */
+.carousel-item {
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* 50% Kala rang photo k upar */
+    z-index: 1;
+}
+
+/* Text Styling */
+.carousel-caption {
+    z-index: 2; /* Overlay ke upar text ayega */
+    bottom: 30%; /* Text ko thora center mein layega */
+}
+
+.carousel-caption h1 {
+    font-weight: 800;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+}
+
+.carousel-caption p {
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+/* --- CAROUSEL STYLING END --- */
+
+
+
+
+/* --- SLIDER CONTAINER --- */
+.slider-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    padding: 10px 0 30px 0; /* Thori padding di taake shadow kate na */
+}
+
+/* Custom Scrollbar (Yellow) */
+.slider-container::-webkit-scrollbar {
+    height: 8px;
+}
+.slider-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+.slider-container::-webkit-scrollbar-thumb {
+    background: #ffc107;
+    border-radius: 4px;
+}
+/* --- CARDS STYLING (UPDATED SIZE) --- */
+.property-card-wrapper {
+    display: inline-block;
+    width: 350px;  /* Size Bara kar diya (Pehle 280px tha) */
+    margin-right: 20px;
+    vertical-align: top;
+    transition: transform 0.3s ease;
+}
+
+.property-card-wrapper:hover {
+    transform: translateY(-5px); 
+}
+
+.property-img {
+    height: 250px; /* Tasveer bhi bari kar di (Pehle 180px thi) */
+    object-fit: cover;
+    width: 100%;
+}
+
+/* --- TEXT BUTTONS STYLING (UPDATED) --- */
+.custom-btn {
+    background-color: #1a1a1a; 
+    color: #ffc107; 
+    border: 1px solid #ffc107;
+    
+    /* Text settings */
+    padding: 10px 25px; 
+    border-radius: 8px; 
+    font-size: 1rem; 
+    font-weight: bold; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* Buttons k darmian Distance (Gap) */
+    margin-left: 30px; 
+}
+
+/* Hover Effect */
+.custom-btn:hover {
+    background-color: #ffc107;
+    color: #000;
+    transform: scale(1.1); 
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.5);
+}
+
+.custom-btn:active {
+    transform: scale(0.95);
+}
+
+
+
+
+/* --- WHY CHOOSE US SECTION --- */
+
+.feature-box {
+    background-color: #262626; /* Thoda sa light black box k liye */
+    border: 1px solid #333;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect: Box thoda upar uthay ga aur Gold Border ayega */
+.feature-box:hover {
+    transform: translateY(-10px);
+    border-color: #ffc107;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Icon Styling */
+.icon-circle {
+    display: inline-block;
+    padding: 15px;
+    border-radius: 50%;
+    background-color: rgba(255, 193, 7, 0.1); /* Halka sa Gold Background */
+    transition: all 0.3s ease;
+}
+
+.feature-box:hover .icon-circle {
+    background-color: #ffc107; /* Hover par Pura Gold ho jaye */
+}
+
+.feature-box:hover .icon-circle i {
+    color: #000 !important; /* Icon Black ho jaye */
+}
+
+
+
+
+
+/* --- FOOTER STYLING --- */
+.footer-section {
+    background-color: #111; /* Pitch Black Background */
+    padding-top: 60px;
+    border-top: 5px solid #ffc107; /* Gold Top Border */
+}
+
+/* Contact Icons (Phone/Email) */
+.icon-box {
+    width: 40px;
+    height: 40px;
+    background-color: #262626;
+    color: #ffc107;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect on Contact List */
+.footer-contact a:hover .icon-box {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.footer-contact a:hover span.text-white {
+    color: #ffc107 !important; /* Text bhi Gold ho jaye */
+}
+
+/* Social Media Buttons */
+.social-btn {
+    width: 50px;
+    height: 50px;
+    background-color: #262626;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    text-decoration: none;
+    border: 1px solid #333;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: #ffc107;
+    color: #000;
+    transform: translateY(-5px) rotate(360deg); /* Ghoomne wala effect */
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.5);
+}
+
+
+
+
+
+
+
+/* === LUXURY ABOUT PAGE STYLES (Final Version) === */
+
+/* Photo Frame */
+.img-frame {
+    width: 300px; /* Thoda aur bara kia */
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #ffc107;
+    box-shadow: 0 0 40px rgba(255, 193, 7, 0.4); /* Stronger Glow */
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Photo Adjustment (NO ZOOM NEEDED NOW) */
+.img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Purana zoom aur position hata diya kyunke photo ab perfect hai */
+}
+
+/* NEW: Premium Glass Social Icons */
+.glass-icon-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffc107;
+    font-size: 1.4rem;
+    text-decoration: none;
+    /* Glass Effect */
+    background: rgba(255, 193, 7, 0.05);
+    border: 2px solid rgba(255, 193, 7, 0.3);
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+}
+
+.glass-icon-btn:hover {
+    background: #ffc107;
+    color: #000;
+    box-shadow: 0 0 25px rgba(255, 193, 7, 0.8); /* Tej Glow hover par */
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* NEW: Status Dot (Glowing) */
+.status-dot {
+    height: 12px;
+    width: 12px;
+    background-color: #ffc107;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 15px #ffc107, 0 0 5px #ffc107; /* Double Glow */
+    animation: pulse-gold 2s infinite;
+}
+
+/* Dot ki Animation */
+@keyframes pulse-gold {
+    0% { box-shadow: 0 0 0 0 rgba(255, 193, 7, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 193, 7, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 193, 7, 0); }
+}
+
+/* Luxury Text Card */
+.luxury-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 193, 7, 0.1);
+    border-radius: 25px;
+    padding: 50px;
+}
+
+/* Stats Box */
+.stats-box {
+    border-left: 4px solid #ffc107;
+    padding-left: 20px;
+}
+
+.letter-spacing-2 { letter-spacing: 2px; }
+.shadow-gold { box-shadow: 0 10px 20px -10px rgba(255, 193, 7, 0.5); }
+
+
+
+
+
+
+
+
+/* --- about SOCIAL MEDIA ICONS STYLE --- */
+.social-btn {
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%; /* Gol Circle */
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: #ffc107; /* Gold Background on Hover */
+    border-color: #ffc107 !important;
+    transform: translateY(-5px); /* Thoda upar uthay ga */
+}
+
+.social-btn:hover i {
+    color: #000 !important; /* Icon Black ho jayega */
+}
+/* --- CONTACT PAGE STYLING --- */
+
+/* Contact Box (Dabba) */
+.contact-box {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    text-decoration: none; /* Link ki line khatam */
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Mouse Hover Effect (Glow & Lift) */
+.contact-box:hover {
+    border-color: #ffc107;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.2);
+    background-color: #222;
+}
+
+/* Icon ka Circle */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #000;
+    border: 2px solid #ffc107;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    color: #ffc107;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+/* Jab Box pe mouse aye, to Icon ka rang badle */
+.contact-box:hover .icon-circle {
+    background-color: #ffc107;
+    color: #000;
+}
+
+/* Text Styling */
+.contact-label {
+    color: #ffc107; /* Gold Text */
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.contact-value {
+    color: #fff;
+    font-size: 0.95rem;
+}
